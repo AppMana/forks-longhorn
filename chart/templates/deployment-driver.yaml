@@ -141,15 +141,16 @@ spec:
 {{ default .Values.global.tolerations .Values.longhornDriver.tolerations | toYaml | indent 6 }}
         {{- end }}
       {{- end }}
-      {{- if or .Values.global.nodeSelector .Values.longhornDriver.nodeSelector .Values.global.cattle.windowsCluster.enabled }}
       nodeSelector:
+        kubernetes.io/os: linux
         {{- if and .Values.global.cattle.windowsCluster.enabled .Values.global.cattle.windowsCluster.nodeSelector }}
-{{ toYaml .Values.global.cattle.windowsCluster.nodeSelector | indent 8 }}
+{{ toYaml (omit .Values.global.cattle.windowsCluster.nodeSelector "kubernetes.io/os") | indent 8 }}
         {{- end }}
         {{- if or .Values.global.nodeSelector .Values.longhornDriver.nodeSelector }}
-{{ default .Values.global.nodeSelector .Values.longhornDriver.nodeSelector | toYaml | indent 8 }}
+          {{- with (omit (default .Values.global.nodeSelector .Values.longhornDriver.nodeSelector) "kubernetes.io/os") }}
+{{ toYaml . | indent 8 }}
+          {{- end }}
         {{- end }}
-      {{- end }}
       serviceAccountName: longhorn-service-account
       securityContext:
         runAsUser: 0

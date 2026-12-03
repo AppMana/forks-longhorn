@@ -6616,6 +6616,8 @@ spec:
           #   value: "true"
           
       priorityClassName: "longhorn-critical"
+      nodeSelector:
+        kubernetes.io/os: linux
       serviceAccountName: longhorn-service-account
       securityContext:
         runAsUser: 0
@@ -6757,6 +6759,8 @@ spec:
       - emptyDir: {}
         name: var-run
       priorityClassName: "longhorn-critical"
+      nodeSelector:
+        kubernetes.io/os: linux
 ---
 # Source: longhorn/templates/validate-psp-install.yaml
 #
