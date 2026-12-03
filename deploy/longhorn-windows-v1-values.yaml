@@ -20,6 +20,9 @@ image:
 longhornManager:
   nodeSelector:
     kubernetes.io/os: linux
+longhornGlobalManager:
+  nodeSelector:
+    kubernetes.io/os: linux
 longhornDriver:
   nodeSelector:
     kubernetes.io/os: linux

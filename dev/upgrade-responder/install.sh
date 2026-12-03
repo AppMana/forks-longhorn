@@ -248,7 +248,39 @@ configMap:
           "dataType": "string",
           "maxLen": 200
         },
+        "longhornV2DataEngineHugepageEnabled": {
+          "dataType": "string",
+          "maxLen": 200
+        },
+        "longhornV2DataEngineInterruptModeEnabled": {
+          "dataType": "string",
+          "maxLen": 200
+        },
+        "longhornV2DataEngineCPUIsolationEnabled": {
+          "dataType": "string",
+          "maxLen": 200
+        },
         "longhornDistro": {
+          "dataType": "string",
+          "maxLen": 200
+        },
+        "longhornSettingDefaultUblkQueueDepth": {
+          "dataType": "string",
+          "maxLen": 200
+        },
+        "longhornSettingDefaultUblkNumberOfQueue": {
+          "dataType": "string",
+          "maxLen": 200
+        },
+        "longhornSettingReplicaRebuildConcurrentSyncLimit": {
+          "dataType": "string",
+          "maxLen": 200
+        },
+        "longhornSettingDefaultNvmeTcpNrIoQueues": {
+          "dataType": "string",
+          "maxLen": 200
+        },
+        "longhornSettingAllowInstanceManagerAutomaticUpgrade": {
           "dataType": "string",
           "maxLen": 200
         }
@@ -276,6 +308,36 @@ configMap:
           "dataType": "float"
         },
         "longhornDiskFilesystemCount": {
+          "dataType": "float"
+        },
+        "longhornBlockTypeDiskDriverAioCount": {
+          "dataType": "float"
+        },
+        "longhornBlockTypeDiskDriverNvmeCount": {
+          "dataType": "float"
+        },
+        "longhornBlockTypeDiskDriverVirtioScsiCount": {
+          "dataType": "float"
+        },
+        "longhornBlockTypeDiskDriverVirtioBlkCount": {
+          "dataType": "float"
+        },
+        "longhornBlockTypeDiskDriverVirtioPciCount": {
+          "dataType": "float"
+        },
+        "longhornV2DataEngineCpuCores": {
+          "dataType": "float"
+        },
+        "longhornV2DataEngineHugepageSize": {
+          "dataType": "float"
+        },
+        "longhornV2DataEngineIobufSmallPoolSize": {
+          "dataType": "float"
+        },
+        "longhornV2DataEngineIobufLargePoolSize": {
+          "dataType": "float"
+        },
+        "longhornV2DataEngineNumberOfCPUCores": {
           "dataType": "float"
         },
         "longhornInstanceManagerAverageCpuUsageMilliCores": {
@@ -384,6 +446,51 @@ configMap:
         "longhornVolumeAccessModeUnknownCount": {
           "dataType": "float"
         },
+        "longhornVolumeDataEngineV1Count": {
+          "dataType": "float"
+        },
+        "longhornVolumeDataEngineV2Count": {
+          "dataType": "float"
+        },
+        "longhornVolumeDataEngineAllCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSizeLessThan1GiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize1To2GiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize2To5GiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize5To10GiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize10To20GiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize20To50GiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize50To100GiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize100To200GiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize200To500GiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize500GiBTo1TiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSize1To2TiBCount": {
+          "dataType": "float"
+        },
+        "longhornVolumeSizeGt2TiBCount": {
+          "dataType": "float"
+        },
         "longhornVolumeAverageActualSizeBytes": {
           "dataType": "float"
         },
@@ -460,6 +567,21 @@ configMap:
           "dataType": "float"
         },
         "longhornSettingSnapshotHeavyTaskConcurrentLimit": {
+          "dataType": "float"
+        },
+        "longhornSettingSupportBundleNodeCollectionTimeout": {
+          "dataType": "float"
+        },
+        "longhornSettingReplicaAutoBalanceDiskPressurePercentage": {
+          "dataType": "float"
+        },
+        "longhornSettingConcurrentBackingImageReplenishPerNodeLimit": {
+          "dataType": "float"
+        },
+        "longhornSettingDefaultMinNumberOfBackingImageCopies": {
+          "dataType": "float"
+        },
+        "longhornSettingDefaultBackupBlockSize": {
           "dataType": "float"
         }
       }
